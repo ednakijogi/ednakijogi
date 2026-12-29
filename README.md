@@ -23,12 +23,14 @@ My work and research interests span public finance, labour markets, economic dev
 - **Data collection:** KoboToolbox, ODK, SurveyCTO
 - **Research:** Quantitative research, data quality, evaluation and policy analysis
 
-## Featured Research Projects
+## Featured Research
 
 ### Africa Youth Employment Analysis
 An applied statistical analysis of youth employment trends and socioeconomic indicators across African countries using R, ILOSTAT and World Bank data.
 
-*Project development in progress.*
+**Methods:** Descriptive statistics, correlation analysis, ANOVA and regression modelling.
+
+**Tools:** R, RStudio and Quarto.
 
 ## Connect With Me
 
